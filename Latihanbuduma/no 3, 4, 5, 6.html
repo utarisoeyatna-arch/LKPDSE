@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        //SAKLAR LAMPU//
+        
+function lampu() {
+    let saklar = Number(prompt("Masukkan angka 0 atau 1:"));
+
+    if (saklar == 0) {
+        alert("Lampu OFF");
+    } else if (saklar == 1) {
+        alert("Lampu ON");
+    } else {
+        alert("Input tidak valid! Masukkan 0 atau 1.");
+    }
+}
+lampu();
+
+try {
+    lampu();
+} catch (error) {
+    alert("Terjadi kesalahan: " + error.message);
+}
+
+
+       // PROGRAM DISKON//
+diskon = nama => {
+    let total = 0;
+
+    for (let i = 1; i <= 3; i++) {
+        let barang = Number(prompt(`Masukkan harga barang ${i}: `));
+        total += barang;
+    }
+
+    let diskon = total * 0.1;
+
+    if (total > 100000) {
+        let hargaSetelahDiskon = total - diskon;
+
+        alert(`Total harga setelah diskon 10%: ${hargaSetelahDiskon} ${nama}`);
+    } else {
+        alert(`Total harga: ${total} ${nama}`);
+    }
+};
+diskon("utari");
+
+try {
+    diskon("utari");
+} catch (error) {
+    alert("Terjadi kesalahan: " + error.message);
+}
+
+ //GAJI KLEMBUR KARYAWAN//
+
+ lembur = (nama) => {
+    let jam = Number(prompt("Masukkan jumlah jam lembur: "));
+    let gaji = 0;
+
+    if (jam < 6) {
+        gaji = 100000;
+    } else if (jam == 6) {
+        gaji = 200000;
+    } else {
+        gaji = 300000;
+    }
+
+    alert(`Jam lembur: ${jam} jam\nGaji lembur: Rp${gaji}`);
+};
+lembur("utari");
+
+try {
+    lembur("utari");
+} catch (error) {
+    alert("Terjadi kesalahan: " + error.message);
+}
+
+//TINGGI AIR//
+
+const pintuAir = () => {
+    let tinggiAir = Number(prompt("Masukkan tinggi air (meter): "));
+    let status = "";
+
+    if (tinggiAir <= 500.0) {
+        status = "AMAN";
+    } else if (tinggiAir <= 600.0) {
+        status = "WASPADA";
+    } else if (tinggiAir <= 650.0) {
+        status = "SIAGA 2";
+    } else {
+        status = "SIAGA 1";
+    }
+
+    alert(`Tinggi air: ${tinggiAir} meter\nStatus pintu air: ${status}`);
+};
+pintuAir();
+
+try {
+    pintuAir();
+} catch (error) {
+    alert("Terjadi kesalahan: " + error.message);
+}
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tahun Kabisat</title>
+</head>
+<body>
+    <script>
+        //for//
+        function kabisat() {
+    for (let a = 1600; a <= 2044; a++) {
+        if (a % 4 == 0) {
+            if (a % 100 == 0) {
+                if (a % 400 == 0) {
+                    console.log(`Tahun kabisat ${a}`);
+                } else {
+                    console.log(`Bukan tahun kabisat ${a}`);
+                }
+            } else {
+                console.log(`Tahun kabisat ${a}`);
+            }
+        } else {
+            console.log(`Bukan tahun kabisat ${a}`);
+        }
+    }
+}
+
+try {
+    kabisat();
+} catch (error) {
+    alert("Terjadi kesalahan: " + error.message);
+}
+       
+        //while//
+
+        function kabisat (){
+    let b = 1600
+    while (b <= 2044){
+        b++ 
+        if (b % 4 == 0){
+            if (b % 100 == 0){
+                if (b % 400 == 0){
+                    console.log (`tahun kabisat ${b}`);
+                } else {
+                    console.log (`bukan tahun kabisat ${b}`);
+                }
+            } else{
+                console.log (`tahun kabisat ${b}`);
+            }
+        } else {
+            console.log (`bukan tahun kabisat ${b}`)
+        }
+    }
+}
+
+try {
+    kabisat();
+} catch (error) {
+    alert("Terjadi kesalahan: " + error.message);
+}
+
+
+        // do-while//
+    function kabisat() {
+    let b = 1600;
+
+    do {
+        if (b % 4 == 0) {
+            if (b % 100 == 0) {
+                if (b % 400 == 0) {
+                    console.log(`tahun kabisat ${b}`);
+                } else {
+                    console.log(`bukan tahun kabisat ${b}`);
+                }
+            } else {
+                console.log(`tahun kabisat ${b}`);
+            }
+        } else {
+            console.log(`bukan tahun kabisat ${b}`);
+        }
+
+        b++;
+
+    } while (b <= 2044);
+}
+
+try {
+    kabisat();
+} catch (error) {
+    alert("Terjadi kesalahan: " + error.message);
+}
+        
+    </script>
+</body>
+</html>

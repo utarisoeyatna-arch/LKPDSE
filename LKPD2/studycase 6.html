@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleksi Penerimaan Siswa</title>
+</head>
+<body>
+    <script>
+        // Soal PPDB
+        let jalurRapot = 50;
+        let jalurPrestasi = 85;
+        let numerasi = 85;
+        let testJurusan = 75;
+        let tahunKedua = true;
+
+        // If neneknya: jalur rapor
+        if (jalurRapot >= 85) {
+            console.log("Selamat masuk jalur rapor");
+
+            // If ibunya: tes numerasi
+            if (numerasi >= 75) {
+                console.log("Lolos numerasi, lanjut tes jurusan");
+
+                // If anaknya: tes jurusan
+                if (testJurusan >= 75) {
+                    console.log("Selamat masuk jurusan PPLG");
+                } else {
+                    console.log("Mohon maaf, tidak diterima di jurusan PPLG");
+                }
+
+            } else {
+                console.log("Gagal tes numerasi, coba lagi");
+            }
+
+        } else if (jalurPrestasi > 75) {
+            console.log("Selamat masuk jalur prestasi");
+
+            // If ibunya: tes numerasi
+            if (numerasi >= 75) {
+                console.log("Lolos numerasi, lanjut tes jurusan");
+
+                // If anaknya: tes jurusan
+                if (testJurusan >= 75) {
+                    console.log("Selamat masuk jurusan PPLG");
+                } else {
+                    console.log("Mohon maaf, tidak diterima di jurusan PPLG");
+                }
+
+            } else {
+                console.log("Gagal tes numerasi, coba lagi");
+            }
+
+        } else {
+            console.log("Mohon maaf, Anda tidak diterima di Wikrama");
+
+            if (tahunKedua == true) {
+                console.log("Silakan coba tahun kedua");
+            } else {
+                console.log("Tidak bisa coba tahun kedua");
+            }
+        }
+    </script>
+</body>
+</html>

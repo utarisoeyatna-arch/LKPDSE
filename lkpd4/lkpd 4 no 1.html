@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function hitungGrade() {
+    let pabp =  Number(prompt("Masukan nilai PABP"))
+    let matematika =  Number(prompt("Masukan nilai MTK"))
+    let dpk =  Number(prompt("Masukan nilai DPK"))
+    let rata = (pabp + matematika + dpk) / 3
+    let grade
+
+    if (rata >= 80 && rata <= 100) {
+        grade = "A"
+    } else if (rata >= 75) {
+        grade = "B"
+    } else if (rata >= 65) {
+        grade = "C"
+    } else if (rata >= 45) {
+        grade = "D"
+    } else if (rata >= 0) {
+        grade = "E"
+    } else {
+        grade = "K"
+    }
+
+    alert("Nilai rata-rata: " + rata +
+          "\nGrade: " + grade
+        )
+} hitungGrade()
+try{
+    alert(" ayo hitung Grade" + grade(kelulusan));
+} catch(err){
+     alert("Ada yang salah! \n" + err.name + " " + err.message);
+}
+    </script>
+</body>
+</html>

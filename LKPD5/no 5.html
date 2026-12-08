@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilangan Terbesar dan Terkecil</title>
+</head>
+<body>
+
+    <script>
+        function nama() {
+            let angka;
+        let terbesar;
+        let terkecil;
+        let total = 0;
+        let rataRata;
+
+        for (let i = 1; i <= 20; i++) {
+            angka = Number(prompt("Masukkan bilangan ke-" + i));
+
+            if (i === 1) {
+                terbesar = angka;
+                terkecil = angka;
+            } else {
+                if (angka > terbesar) {
+                    terbesar = angka;
+                }
+
+                if (angka < terkecil) {
+                    terkecil = angka;
+                }
+            }
+
+            total = total + angka;
+        }
+
+        rataRata = total / 20;
+
+        alert("Hasil Perhitungan");
+        alert("Bilangan terbesar: " + terbesar );
+        alert("Bilangan terkecil: " + terkecil );
+        alert("Rata-rata: " + rataRata);
+       
+        }
+        nama()
+
+
+        //while
+        function hitungAngka() {
+    let angka;
+    let terbesar;
+    let terkecil;
+    let total = 0;
+    let rataRata;
+    let i = 1;
+
+    while (i <= 20) {
+        angka = Number(prompt("Masukkan bilangan ke-" + i));
+
+        if (i === 1) {
+            terbesar = angka;
+            terkecil = angka;
+        } else {
+            if (angka > terbesar) {
+                terbesar = angka;
+            }
+
+            if (angka < terkecil) {
+                terkecil = angka;
+            }
+        }
+
+        total = total + angka;
+        i++;
+    }
+
+    rataRata = total / 20;
+
+    alert("Hasil Perhitungan");
+    alert("Bilangan terbesar: " + terbesar);
+    alert("Bilangan terkecil: " + terkecil);
+    alert("Rata-rata: " + rataRata);
+}
+
+hitungAngka()
+
+//do-while
+
+function Angka() {
+    let angka;
+    let terbesar;
+    let terkecil;
+    let total = 0;
+    let rataRata;
+    let i = 1;
+
+    do {
+        angka = Number(prompt("Masukkan bilangan ke-" + i));
+
+        if (i === 1) {
+            terbesar = angka;
+            terkecil = angka;
+        } else {
+            if (angka > terbesar) {
+                terbesar = angka;
+            }
+
+            if (angka < terkecil) {
+                terkecil = angka;
+            }
+        }
+
+        total = total + angka;
+        i++;
+
+    } while (i <= 20);
+
+    rataRata = total / 20;
+
+    alert("Hasil Perhitungan");
+    alert("Bilangan terbesar: " + terbesar);
+    alert("Bilangan terkecil: " + terkecil);
+    alert("Rata-rata: " + rataRata);
+}
+
+Angka();
+    
+    </script>
+
+</body>
+</html>

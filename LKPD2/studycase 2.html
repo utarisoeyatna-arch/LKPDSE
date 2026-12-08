@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> document </title>
+</head>
+<body>
+     <script>
+            //pendaftaran ekstrakulikuler//
+int ()
+    let stringekstrakurikuler, wawancara;
+    let doublenilaiProduktif, nilaiLogika;
+
+    cout << "Pilih ekstrakurikuler: ";
+    cin >> ekstrakurikuler;
+
+    if (ekstrakurikuler == "Programming") {
+        cout << "Nilai produktif: ";
+        cin >> nilaiProduktif;
+
+        if (nilaiProduktif >= 80) {
+            cout << "Nilai tes logika: ";
+            cin >> nilaiLogika;
+
+            if (nilaiLogika >= 70) {
+                cout << "Hasil wawancara (Berhasil/Gagal): ";
+                cin >> wawancara;
+
+                if (wawancara == "Berhasil") {
+                    cout << "Diterima sebagai anggota";
+                } else {
+                    cout << "Tidak diterima";
+                }
+            } else {
+                cout << "Tidak diterima";
+            }
+        } else {
+            cout << "Tidak diterima";
+        }
+    } else {
+        cout << "Tidak diterima";
+    }
+
+    return 0;
+    </script>
+</body>
+</html>
+

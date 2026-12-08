@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> document </title>
+</head>
+<body>
+     <script>
+            //pembelian laptop pelajar//
+int () 
+   let stringkartuPelajar, jaminan;
+    let doublehargaLaptop, dp;
+
+    cout << "Memiliki kartu pelajar? (Ada/Tidak): ";
+    cin >> kartuPelajar;
+
+    if (kartuPelajar == "Ada") {
+        cout << "Harga laptop: Rp";
+        cin >> hargaLaptop;
+
+        if (hargaLaptop > 5000000) {
+            cout << "Jumlah DP: Rp";
+            cin >> dp;
+
+            if (dp >= hargaLaptop * 0.30) {
+                cout << "Jaminan orang tua? (Ada/Tidak): ";
+                cin >> jaminan;
+
+                if (jaminan == "Ada") {
+                    cout << "Cicilan disetujui";
+                } else {
+                    cout << "Pengajuan ditolak";
+                }
+            } else {
+                cout << "Pengajuan ditolak";
+            }
+        } else {
+            cout << "Pengajuan ditolak";
+        }
+    } else {
+        cout << "Pengajuan ditolak";
+    }
+
+    return 0;
+    </script>
+</body>
+</html>
+

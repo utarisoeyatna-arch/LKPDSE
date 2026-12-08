@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let nilaiProduktif, nilaiCoding;
+    let  portofolio, wawancara;
+
+    cout << "Nilai produktif: ";
+    cin >> nilaiProduktif;
+
+    if (nilaiProduktif >= 80) {
+        cout << "Memiliki portofolio? (Ada/Tidak): ";
+        cin >> portofolio;
+
+        if (portofolio == "Ada") {
+            cout << "Nilai tes coding: ";
+            cin >> nilaiCoding;
+
+            if (nilaiCoding >= 75) {
+                cout << "Hasil wawancara (Lulus/Gagal): ";
+                cin >> wawancara;
+
+                if (wawancara == "Lulus") {
+                    cout << "Diterima magang";
+                } else {
+                    cout << "Tidak diterima";
+                }
+            } else {
+                cout << "Tidak diterima";
+            }
+        } else {
+            cout << "Tidak diterima";
+        }
+    } else {
+        cout << "Tidak diterima";
+    }
+
+    </script>
+</body>
+</html>

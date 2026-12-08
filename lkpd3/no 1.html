@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let total = hargabuah(berat);
+        alert("Total harga jeruk: Rp " + total + "\n" +
+            "Diskon: Rp " + (diskon) + "\n" +
+            "Total harga setelah diskon: Rp " + (total - (total * 0.05))
+        );
+        let angka = Number (prompt("Masukan angka"))
+        function cekbilangan (angka) {
+            let satuan = angka % 10;
+            let puluhan = Math.floor((angka % 100) / 10) ;
+            let ratusan = Math.floor( angka % 10000 / 100);
+
+        alert(`Bilangan: ${angka}\nSatuan: ${satuan}\nPuluhan: ${puluhan}\nRatusan: ${ratusan}`);
+
+        }
+
+try {
+    alert("Total harga buah jeruk adalah Rp. " + hargabuah(berat));
+} catch(err) {
+    alert("Ada yang salah! \n" + err.name + " " + err.message);
+}
+    </script>
+</body>
+</html>
